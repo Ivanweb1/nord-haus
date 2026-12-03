@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>НОРД ХАУС — Зимний глэмпинг в хвойном лесу</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Preloader strip (subtle top hairline while frames cache) -->
+  <div class="load-bar" id="loadBar" aria-hidden="true">
+    <div class="load-bar__fill" id="loadBarFill"></div>
+  </div>
+
+  <!-- Fixed minimal header -->
+  <header class="header">
+    <a href="#scene-1" class="brand" data-goto="0">
+      <svg class="brand__mark" width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+        <path d="M14 2L16.2 11.8L26 14L16.2 16.2L14 26L11.8 16.2L2 14L11.8 11.8L14 2Z" stroke="currentColor" stroke-width="1.35" />
+        <circle cx="14" cy="14" r="2.2" fill="currentColor" />
+      </svg>
+      <span class="brand__text">Норд<br />Хаус</span>
+    </a>
+
+    <nav class="nav" aria-label="Навигация">
+      <button class="nav__link is-active" type="button" data-goto="0">Домики</button>
+      <button class="nav__link" type="button" data-goto="0.52">Чан и баня</button>
+      <button class="nav__link" type="button" data-goto="1">Бронирование</button>
+    </nav>
+
+    <button class="header__cta" type="button" id="openBookingHeader">Связаться</button>
+  </header>
+
+  <!-- Scroll stage: 3 ultra-clean screens driven by 144 video frames -->
+  <main class="scroll-track" id="scrollTrack">
+    <div class="viewport">
+      <!-- Fullscreen scroll-scrubbed video canvas -->
+      <canvas id="heroCanvas" class="hero-canvas"></canvas>
+
+      <!-- Live subtle bokeh snowflakes overlay -->
+      <canvas id="snowCanvas" class="snow-canvas" aria-hidden="true"></canvas>
+
+      <!-- Subtle atmospheric vignettes for crisp typography legibility -->
+      <div class="vignette vignette--top"></div>
+      <div class="vignette vignette--bottom"></div>
+
+      <!-- =========================================================
+           ЭКРАН 1: HERO (вдохновлён композицией Duke Boutique)
+           ========================================================= -->
+      <section class="scene scene--1 is-visible" id="scene1" aria-label="Первый экран">
+        <!-- Giant sky display headline -->
+        <div class="hero-title-wrap" id="heroTitleWrap">
+          <h1 class="hero-title">НОРД ХАУС</h1>
+        </div>
+
+        <!-- Left column -->
+        <div class="hero-left">
+          <div class="social-pills">
+            <a href="#booking" class="micro-pill" data-goto="1" aria-label="Telegram">TG</a>
+            <a href="#booking" class="micro-pill" data-goto="1" aria-label="Instagram">IG</a>
+            <a href="#booking" class="micro-pill" data-goto="0.52" aria-label="Локация">40 мин</a>
+          </div>
+
+          <button class="wavy-badge" type="button" id="openBookingBadge">
+            <svg class="wavy-badge__shape" viewBox="0 0 140 140" fill="none" aria-hidden="true">
+              <path d="M70 4 C80 4, 86 12, 96 15 C106 18, 116 14, 123 22 C130 30, 126 40, 129 50 C132 60, 138 66, 136 76 C134 86, 126 92, 123 102 C120 112, 122 122, 114 128 C106 134, 96 130, 86 132 C76 134, 70 138, 60 136 C50 134, 44 126, 34 123 C24 120, 14 122, 9 113 C4 104, 10 94, 8 84 C6 74, 2 68, 5 58 C8 48, 16 42, 19 32 C22 22, 22 12, 31 8 C40 4, 48 10, 58 7 C64 5, 67 4, 70 4 Z" />
+            </svg>
+            <span class="wavy-badge__inner">
+              <span class="wavy-badge__arrow">↗</span>
+              <span class="wavy-badge__label">Выбрать<br />даты</span>
+            </span>
+          </button>
+
+          <div class="hero-manifesto">
+            <svg class="star-icon" width="26" height="26" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+              <path d="M14 2V26M2 14H26M5.5 5.5L22.5 22.5M22.5 5.5L5.5 22.5" stroke="currentColor" stroke-width="1.2" />
+            </svg>
+            <p class="hero-manifesto__text">
+              ТИШИНА ЛЕСА<br />
+              И ТЕПЛО КАМИНА<br />
+              В 40 МИНУТАХ ОТ ГОРОДА
+            </p>
+          </div>
+        </div>
+
+        <!-- Right column -->
+        <div class="hero-right">
+          <div class="feature-card-wrap">
+            <!-- Architectural callout line pointing to the cabin roof -->
+            <svg class="callout-line" width="96" height="58" viewBox="0 0 96 58" fill="none" aria-hidden="true">
+              <path d="M2 54 L36 12 L94 12" stroke="rgba(242,246,250,0.58)" stroke-width="1" />
+              <circle cx="91" cy="12" r="4" fill="#F2F6FA" />
+              <circle cx="91" cy="12" r="8" fill="rgba(242,246,250,0.22)" />
+            </svg>
+
+            <div class="glass-card" data-goto="1" role="button" tabindex="0">
+              <div class="glass-card__top">
+                <span class="glass-card__dot-icon" aria-hidden="true">✦</span>
+                <img class="glass-card__thumb" src="frames/frame_0110.jpg" alt="Тёплый домик Норд Хаус с банным чаном" />
+              </div>
+              <div class="glass-card__bottom">
+                <div>
+                  <div class="glass-card__title">A-frame с чаном</div>
+                  <div class="glass-card__price">от 14 900 ₽ / ночь</div>
+                </div>
+                <span class="glass-card__btn" aria-hidden="true">↗</span>
+              </div>
+            </div>
+
+            <p class="feature-card-caption">
+              Панорамные окна в пол, живой камин и кедровый чан 40°C прямо на вашей террасе.
+            </p>
+          </div>
+
+          <div class="guests-proof">
+            <div class="guests-proof__row">
+              <div class="avatar-stack">
+                <img class="avatar" src="assets/avatars/avatar-1.jpg" alt="Гостья Алина" />
+                <img class="avatar" src="assets/avatars/avatar-2.jpg" alt="Гость Максим" />
+                <img class="avatar" src="assets/avatars/avatar-3.jpg" alt="Гостья Елена" />
+                <img class="avatar" src="assets/avatars/avatar-4.jpg" alt="Гость Дмитрий" />
+              </div>
+              <div class="guests-proof__meta">
+                <strong>120+ гостей</strong>
+                <span>рейтинг 4.9 ★</span>
+              </div>
+            </div>
+            <div class="guests-proof__divider"></div>
+            <button class="guests-proof__link" type="button" id="openReviewsBtn">
+              <span>Читать отзывы</span>
+              <span>↗</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Subtle scroll cue -->
+        <div class="scroll-cue">
+          <span>Листайте вниз</span>
+          <span class="scroll-cue__line"></span>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           ЭКРАН 2: АТМОСФЕРА И ПЛАШКИ-ВЫНОСКИ (как Sea view / Parking)
+           ========================================================= -->
+      <section class="scene scene--2" id="scene2" aria-label="Атмосфера и удобства">
+        <div class="scene2-header">
+          <span class="eyebrow">02 · АТМОСФЕРА ЗИМНЕГО ЛЕСА</span>
+          <h2 class="scene-heading">Снег за окном.<br />Тепло внутри.</h2>
+        </div>
+
+        <!-- Floating frosted glass pills pinned to real video elements -->
+        <div class="pin-pill pin-pill--forest">
+          <span class="pin-pill__icon" aria-hidden="true">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M12 3L6 12h4l-3 6h10l-3-6h4L12 3z" />
+              <path d="M12 18v3" />
+            </svg>
+          </span>
+          <span class="pin-pill__content">
+            <strong>12 соток леса</strong>
+            <small>без соседей и шума</small>
+          </span>
+        </div>
+
+        <div class="pin-pill pin-pill--fireplace">
+          <span class="pin-pill__icon" aria-hidden="true">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M12 2c.5 3.5-3 5.5-3 9.5a5 5 0 0010 0c0-2.5-1.5-4.5-2.5-6-.5 1.8-1.5 2.5-2.5 2.5 0-2.2-.8-4.5-2-6z" />
+            </svg>
+          </span>
+          <span class="pin-pill__content">
+            <strong>Живой камин</strong>
+            <small>берёзовые дрова включены</small>
+          </span>
+        </div>
+
+        <div class="pin-pill pin-pill--hottub">
+          <span class="pin-pill__icon" aria-hidden="true">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M4 13h16v3a4 4 0 01-4 4H8a4 4 0 01-4-4v-3z" />
+              <path d="M8 9c0-1.5 1-2 1-3.5M12 9c0-1.5 1-2 1-3.5M16 9c0-1.5 1-2 1-3.5" />
+            </svg>
+          </span>
+          <span class="pin-pill__content">
+            <strong>Кедровый чан 40°C</strong>
+            <small>топим к вашему приезду</small>
+          </span>
+        </div>
+
+        <div class="scene2-specs">
+          <div class="spec-item">
+            <span class="spec-item__val">68 м²</span>
+            <span class="spec-item__lbl">панорамный A-frame</span>
+          </div>
+          <div class="spec-item">
+            <span class="spec-item__val">до 4</span>
+            <span class="spec-item__lbl">гостей комфортно</span>
+          </div>
+          <div class="spec-item">
+            <span class="spec-item__val">24/7</span>
+            <span class="spec-item__lbl">бесконтактный заезд</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           ЭКРАН 3: ФИНАЛ И БЫСТРОЕ БРОНИРОВАНИЕ
+           ========================================================= -->
+      <section class="scene scene--3" id="scene3" aria-label="Бронирование">
+        <div class="scene3-header">
+          <span class="eyebrow">03 · БРОНИРОВАНИЕ</span>
+          <h2 class="scene-heading scene-heading--large">Ваш вечер у камина<br />начинается здесь</h2>
+        </div>
+
+        <!-- Floating frosted-glass single-row booking strip -->
+        <div class="booking-dock" id="bookingDock">
+          <div class="date-chips" id="dateChips" role="radiogroup" aria-label="Выбор дат">
+            <button class="chip is-active" type="button" data-date="27–29 ноя (2 ночи)" data-nights="2">27–29 ноя</button>
+            <button class="chip" type="button" data-date="4–6 дек (2 ночи)" data-nights="2">4–6 дек</button>
+            <button class="chip" type="button" data-date="11–13 дек (2 ночи)" data-nights="2">11–13 дек</button>
+          </div>
+
+          <div class="booking-dock__divider"></div>
+
+          <div class="addon-chips" id="addonChips">
+            <button class="chip chip--addon is-active" type="button" data-addon="tub" data-price="4500">
+              <span>+ Чан 40°C</span>
+            </button>
+            <button class="chip chip--addon" type="button" data-addon="sauna" data-price="3500">
+              <span>+ Баня</span>
+            </button>
+          </div>
+
+          <div class="booking-dock__divider"></div>
+
+          <div class="booking-dock__action">
+            <div class="booking-dock__total">
+              <strong class="booking-dock__price" id="bookingTotalPrice">34 300 ₽</strong>
+              <span class="booking-dock__meta" id="bookingSummaryLabel">2 ночи · чан 40°C</span>
+            </div>
+            <button class="btn-primary" type="button" id="confirmBookingBtn">
+              <span>Забронировать</span>
+              <span class="btn-primary__arrow">↗</span>
+            </button>
+          </div>
+        </div>
+
+        <footer class="mini-footer">
+          Норд Хаус
+        </footer>
+      </section>
+
+      <!-- Right-edge minimal progress dots -->
+      <aside class="stage-dots" aria-label="Экраны">
+        <button class="stage-dot is-active" type="button" data-goto="0" aria-label="Экран 1"></button>
+        <button class="stage-dot" type="button" data-goto="0.52" aria-label="Экран 2"></button>
+        <button class="stage-dot" type="button" data-goto="1" aria-label="Экран 3"></button>
+      </aside>
+    </div>
+  </main>
+
+  <!-- Minimal Glass Modal (Booking / Reviews) -->
+  <div class="modal-backdrop" id="modalBackdrop" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal__close" type="button" id="closeModalBtn" aria-label="Закрыть">✕</button>
+
+      <!-- Booking view -->
+      <div class="modal__pane" id="modalBookingPane">
+        <span class="eyebrow">БРОНИРОВАНИЕ · НОРД ХАУС</span>
+        <h3 class="modal__title" id="modalTitle">Подтвердить даты</h3>
+        <p class="modal__summary" id="modalSummaryText">27–29 ноя (2 ночи) · Чан 40°C — 34 300 ₽</p>
+        <form class="modal-form" id="bookingForm">
+          <label class="field">
+            <span>Ваше имя</span>
+            <input type="text" name="name" placeholder="Анна" required />
+          </label>
+          <label class="field">
+            <span>Телефон или Telegram</span>
+            <input type="text" name="contact" placeholder="+7 (999) 000-00-00" required />
+          </label>
+          <button class="btn-primary btn-primary--full" type="submit">Отправить заявку ↗</button>
+        </form>
+        <div class="modal__success" id="bookingSuccess" hidden>
+          <div class="modal__check">✓</div>
+          <h4>Заявка принята</h4>
+          <p>Администратор Норд Хаус напишет вам в течение 15 минут и закрепит выбранные даты.</p>
+        </div>
+      </div>
+
+      <!-- Reviews view -->
+      <div class="modal__pane" id="modalReviewsPane" hidden>
+        <span class="eyebrow">ОТЗЫВЫ ГОСТЕЙ · 4.9 ★</span>
+        <h3 class="modal__title">Почему возвращаются зимой</h3>
+        <div class="reviews-list">
+          <article class="review-item">
+            <p>«Приехали в метель, а чан уже парил на террасе. Вечером топили камин и смотрели на снег через огромное окно — лучшая перезагрузка за год.»</p>
+            <span>Алина К. · ноябрь</span>
+          </article>
+          <article class="review-item">
+            <p>«Очень тихо, соседей вообще не видно. В домике тепло, пахнет деревом, заезд бесконтактный — всё продумано до мелочей.»</p>
+            <span>Максим В. · декабрь</span>
+          </article>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
